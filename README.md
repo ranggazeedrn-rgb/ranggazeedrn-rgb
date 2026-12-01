@@ -28,12 +28,8 @@ Saya senang mengubah ide menjadi pengalaman digital yang berguna. Di sini saya m
 | [UKK-2026-RANGGA](https://github.com/ranggazeedrn-rgb/UKK-2026-RANGGA) | Proyek UKK 2026. Repositori dideskripsikan sebagai **PROJECT UKK 2026**. | PHP · [Lihat website](https://ukk-2026-rangga.gt.tc) |
 | [KOTAK-ALAT](https://github.com/ranggazeedrn-rgb/KOTAK-ALAT) | Proyek web yang menjadi bagian dari portofolio saya. | TypeScript · [Coba demo](https://kotakalatrangga.vercel.app) |
 | [Bumi Rangka](https://github.com/ranggazeedrn-rgb/bumi-rangka) | Proyek web untuk mengeksplorasi sebuah ide kreatif. | HTML · [Coba demo](https://bumi-rangka.vercel.app) |
-| [Cognitive AI Landing](https://github.com/ranggazeedrn-rgb/cognitive-ai-landing) | Eksplorasi landing page dengan konsep AI. | HTML · [Lihat kode](https://github.com/ranggazeedrn-rgb/cognitive-ai-landing) |
-| [Portofolio](https://github.com/ranggazeedrn-rgb/porto-rangga) | Website portofolio pribadi. | HTML · [Kunjungi website](https://porto-rangga-iota.vercel.app/) |
-| [Porto-3D](https://github.com/ranggazeedrn-rgb/Porto-3D) | Eksplorasi portofolio dengan tema 3D. | [Lihat repositori](https://github.com/ranggazeedrn-rgb/Porto-3D) |
-| [Jovtech](https://github.com/ranggazeedrn-rgb/Jovtech) | Proyek bertema teknologi. | TypeScript · [Lihat repositori](https://github.com/ranggazeedrn-rgb/Jovtech) |
-| [Aplikasi](https://github.com/ranggazeedrn-rgb/apps) | Repositori aplikasi mobile. | Kotlin · [Lihat repositori](https://github.com/ranggazeedrn-rgb/apps) |
-| [Dompet Keluarga](https://github.com/ranggazeedrn-rgb/dompet-keluarga) | Proyek privat sesuai deskripsi repositori. | Kotlin · [Lihat repositori](https://github.com/ranggazeedrn-rgb/dompet-keluarga) |
+| [Zentra-Vault](https://github.com/ranggazeedrn-rgb/zentra-vault) | Webb App Untuk menyimpan api key anda  |[Lihat kode](https://github.com/ranggazeedrn-rgb/zentra-vault) |
+| [Portofolio](https://github.com/ranggazeedrn-rgb/porto-rangga) | Website portofolio pribadi. | HTML · [Kunjungi website](https://porto-rangga-iota.vercel.app/)| [Jovtech](https://github.com/ranggazeedrn-rgb/Jovtech) | Proyek bertema teknologi. | TypeScript · [Lihat repositori](https://github.com/ranggazeedrn-rgb/Jovtech) |
 
 ## 🧰 Teknologi yang Saya Jelajahi
 
@@ -62,7 +58,8 @@ Teknologi berikut mencerminkan proyek dan hal-hal yang sedang saya pelajari. Pen
 
 ## 🗂️ Jelajahi Repositori
 
-Saya juga punya repositori lain untuk latihan dan eksperimen, termasuk proyek PHP seperti [UKK-2026-BOOTSTRAP](https://github.com/ranggazeedrn-rgb/UKK-2026-BOOTSTRAP), [UKK2026-PAK-ANSOR](https://github.com/ranggazeedrn-rgb/UKK2026-PAK-ANSOR), [UKK-2026](https://github.com/ranggazeedrn-rgb/UKK-2026), dan [sellora-ukk](https://github.com/ranggazeedrn-rgb/sellora-ukk); serta proyek web seperti [urban-mall-update](https://github.com/ranggazeedrn-rgb/urban-mall-update), [jovan-tools](https://github.com/ranggazeedrn-rgb/jovan-tools), dan [form-buku](https://github.com/ranggazeedrn-rgb/form-buku).
+Saya juga punya repositori lain untuk latihan dan eksperimen, termasuk proyek PHP seperti 
+[sellora-ukk](https://github.com/ranggazeedrn-rgb/sellora-ukk); serta proyek web seperti [urban-mall-update](https://github.com/ranggazeedrn-rgb/urban-mall-update), [jovan-tools](https://github.com/ranggazeedrn-rgb/jovan-tools)
 
 ➡️ [Lihat semua repositori saya](https://github.com/ranggazeedrn-rgb?tab=repositories)
 
