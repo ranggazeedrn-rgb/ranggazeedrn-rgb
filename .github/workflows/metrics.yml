@@ -20,6 +20,7 @@ jobs:
         with:
           filename: assets/github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: ranggazeedrn-rgb
 
       - name: Bahasa teratas (github-languages.svg)
@@ -27,6 +28,7 @@ jobs:
         with:
           filename: assets/github-languages.svg
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: ranggazeedrn-rgb
           plugin_languages: yes
           plugin_languages_limit: 8
@@ -37,6 +39,20 @@ jobs:
         with:
           filename: assets/github-activity.svg
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: ranggazeedrn-rgb
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+
+      - name: Terminal (github-terminal.svg)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/github-terminal.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          template: terminal
+          base: ""
+          user: ranggazeedrn-rgb
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6

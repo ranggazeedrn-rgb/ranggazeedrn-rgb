@@ -73,6 +73,14 @@ Teknologi berikut mencerminkan proyek dan hal-hal yang sedang saya pelajari. Pen
   </picture>
 </div>
 
+<div align="center">
+  <img width="95%" src="assets/github-activity.svg" alt="Kalender kontribusi isometrik GitHub Rangga" />
+</div>
+
+<div align="center">
+  <img width="80%" src="assets/github-terminal.svg" alt="Ringkasan statistik GitHub Rangga bergaya terminal" />
+</div>
+
 > Statistik dan grafik dimuat dari layanan pihak ketiga dan file SVG lokal, sehingga tampilan atau ketersediaannya dapat berubah. Statistik bahasa menunjukkan komposisi kode publik, bukan tingkat kemahiran.
 
 ## 🗂️ Jelajahi Repositori
