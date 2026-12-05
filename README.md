@@ -2,34 +2,54 @@
 
 # 👋 Halo, saya Rangga
 
-### Aspiring Developer · Web & Mobile Development · Belajar dengan membangun
+### Web & Mobile Developer · Belajar dengan membangun
 
 Saya senang mengubah ide menjadi pengalaman digital yang berguna. Di sini saya membagikan proyek, eksperimen, dan proses belajar saya—mulai dari aplikasi web dan proyek PHP hingga eksplorasi mobile.
 
 [![GitHub followers](https://img.shields.io/github/followers/ranggazeedrn-rgb?style=for-the-badge&logo=github&label=Followers)](https://github.com/ranggazeedrn-rgb?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=ranggazeedrn-rgb&style=for-the-badge&color=blueviolet&label=Profile%20views)](https://github.com/ranggazeedrn-rgb)
+<a href="https://github.com/ranggazeedrn-rgb">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=ranggazeedrn-rgb&style=for-the-badge&color=7aa2f7&label=Profile%20views" />
+    <img src="https://komarev.com/ghpvc/?username=ranggazeedrn-rgb&style=for-the-badge&color=bb9af7&label=Profile%20views" alt="Profile views Rangga" />
+  </picture>
+</a>
 [![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Franggazeedrn-rgb&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&color=181717)](https://github.com/ranggazeedrn-rgb?tab=repositories)
 
 </div>
 
 ---
 
+[Tentang](#tentang-saya) · [Proyek](#proyek-pilihan) · [Teknologi](#teknologi-yang-saya-jelajahi) · [Statistik](#statistik-github) · [Kontak](#terhubung)
+
+---
+
 ## 🚀 Tentang Saya
 
-- 🧑‍💻 Developer yang terus berkembang lewat proyek nyata dan eksperimen.
+- 🧑‍💻 Web & Mobile Developer yang terus berkembang lewat proyek nyata dan eksperimen.
 - 🌐 Tertarik membangun website dan aplikasi yang mudah digunakan.
 - 🧪 Suka mencoba teknologi dan pendekatan baru, lalu belajar dari prosesnya.
 - 📌 Profil ini menjadi tempat untuk melihat proyek pilihan dan perjalanan coding saya.
+
+## 🎯 Fokus Saat Ini
+
+- 📚 Sedang dipelajari: [isi sendiri]
+- 🛠️ Sedang dibangun: [isi sendiri]
+- 🔮 Ingin dicoba berikutnya: [isi sendiri]
+
+## 🧑‍🎓 Pengalaman
+
+2026 — PKL di Universitas Mayasari Bhakti sebagai Web & Mobile Developer.
 
 ## ✨ Proyek Pilihan
 
 | Proyek | Tentang | Teknologi / Demo |
 | --- | --- | --- |
-| [UKK-2026-RANGGA](https://github.com/ranggazeedrn-rgb/UKK-2026-RANGGA) | Proyek UKK 2026. Repositori dideskripsikan sebagai **PROJECT UKK 2026**. | PHP · [Lihat website](https://ukk-2026-rangga.gt.tc) |
-| [KOTAK-ALAT](https://github.com/ranggazeedrn-rgb/KOTAK-ALAT) | Proyek web yang menjadi bagian dari portofolio saya. | TypeScript · [Coba demo](https://kotakalatrangga.vercel.app) |
-| [Bumi Rangka](https://github.com/ranggazeedrn-rgb/bumi-rangka) | Proyek web untuk mengeksplorasi sebuah ide kreatif. | HTML · [Coba demo](https://bumi-rangka.vercel.app) |
-| [Zentra-Vault](https://github.com/ranggazeedrn-rgb/zentra-vault) | Webb App Untuk menyimpan api key anda  |[Lihat kode](https://github.com/ranggazeedrn-rgb/zentra-vault) |
-| [Portofolio](https://github.com/ranggazeedrn-rgb/porto-rangga) | Website portofolio pribadi. | HTML · [Kunjungi website](https://porto-rangga-iota.vercel.app/)| [Jovtech](https://github.com/ranggazeedrn-rgb/Jovtech) | Proyek bertema teknologi. | TypeScript · [Lihat repositori](https://github.com/ranggazeedrn-rgb/Jovtech) |
+| [UKK-2026-RANGGA](https://github.com/ranggazeedrn-rgb/UKK-2026-RANGGA) | Website hasil UKK 2026 yang dibangun dengan PHP. | PHP · 🟢 Live · [Lihat website](https://ukk-2026-rangga.gt.tc) |
+| [KOTAK-ALAT](https://github.com/ranggazeedrn-rgb/KOTAK-ALAT) | Aplikasi web kotak alat dengan fitur pembantu pengembang. | TypeScript · 🟢 Live · [Coba demo](https://kotakalatrangga.vercel.app) |
+| [Bumi Rangka](https://github.com/ranggazeedrn-rgb/bumi-rangka) | Website untuk mengeksplorasi ide kreatif dengan desain sederhana. | HTML · 🟢 Live · [Coba demo](https://bumi-rangka.vercel.app) |
+| [Jovtech](https://github.com/ranggazeedrn-rgb/Jovtech) | Proyek bertema teknologi seputar perangkat lunak. | TypeScript · [Lihat repositori](https://github.com/ranggazeedrn-rgb/Jovtech) |
+| [Zentra-Vault](https://github.com/ranggazeedrn-rgb/zentra-vault) | Web app untuk menyimpan API key dengan aman. | [Lihat kode](https://github.com/ranggazeedrn-rgb/zentra-vault) |
+| [Portofolio](https://github.com/ranggazeedrn-rgb/porto-rangga) | Website portofolio pribadi yang menampilkan proyek dan keterampilan. | HTML · 🟢 Live · [Kunjungi website](https://porto-rangga-iota.vercel.app/) |
 
 ## 🧰 Teknologi yang Saya Jelajahi
 
@@ -42,24 +62,22 @@ Teknologi berikut mencerminkan proyek dan hal-hal yang sedang saya pelajari. Pen
 ## 📊 Statistik GitHub
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ranggazeedrn-rgb&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&count_private=true" alt="Statistik GitHub Rangga" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranggazeedrn-rgb&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Bahasa pemrograman teratas Rangga" />
+  <img height="180" src="assets/github-metrics.svg" alt="Statistik GitHub Rangga" />
+  <img height="180" src="assets/github-languages.svg" alt="Bahasa pemrograman teratas Rangga" />
 </div>
 
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=ranggazeedrn-rgb&theme=tokyonight&hide_border=true" alt="GitHub streak Rangga" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ranggazeedrn-rgb&theme=light&hide_border=true" />
+    <img width="70%" src="https://streak-stats.demolab.com?user=ranggazeedrn-rgb&theme=tokyonight&hide_border=true" alt="GitHub streak Rangga" />
+  </picture>
 </div>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/ ಅಭ?username=ranggazeedrn-rgb&theme=tokyo-night&hide_border=true&area=true" alt="Grafik aktivitas GitHub Rangga" />
-</div>
-
-> Statistik dan grafik dimuat secara otomatis dari layanan pihak ketiga, sehingga tampilan atau ketersediaannya dapat berubah. Statistik bahasa menunjukkan komposisi kode publik, bukan tingkat kemahiran.
+> Statistik dan grafik dimuat dari layanan pihak ketiga dan file SVG lokal, sehingga tampilan atau ketersediaannya dapat berubah. Statistik bahasa menunjukkan komposisi kode publik, bukan tingkat kemahiran.
 
 ## 🗂️ Jelajahi Repositori
 
-Saya juga punya repositori lain untuk latihan dan eksperimen, termasuk proyek PHP seperti 
-[sellora-ukk](https://github.com/ranggazeedrn-rgb/sellora-ukk); serta proyek web seperti [urban-mall-update](https://github.com/ranggazeedrn-rgb/urban-mall-update), [jovan-tools](https://github.com/ranggazeedrn-rgb/jovan-tools)
+Saya juga punya repositori lain untuk latihan dan eksperimen, termasuk proyek PHP seperti [sellora-ukk](https://github.com/ranggazeedrn-rgb/sellora-ukk); serta proyek web seperti [urban-mall-update](https://github.com/ranggazeedrn-rgb/urban-mall-update), [jovan-tools](https://github.com/ranggazeedrn-rgb/jovan-tools)
 
 ➡️ [Lihat semua repositori saya](https://github.com/ranggazeedrn-rgb?tab=repositories)
 
@@ -67,6 +85,7 @@ Saya juga punya repositori lain untuk latihan dan eksperimen, termasuk proyek PH
 
 - GitHub: [@ranggazeedrn-rgb](https://github.com/ranggazeedrn-rgb)
 - Portofolio: [porto-rangga-iota.vercel.app](https://porto-rangga-iota.vercel.app/)
+- [Lihat semua repositori](https://github.com/ranggazeedrn-rgb?tab=repositories)
 
 ---
 
