@@ -32,9 +32,9 @@ Saya senang mengubah ide menjadi pengalaman digital yang berguna. Di sini saya m
 
 ## 🎯 Fokus Saat Ini
 
-- 📚 Sedang dipelajari: [isi sendiri]
-- 🛠️ Sedang dibangun: [isi sendiri]
-- 🔮 Ingin dicoba berikutnya: [isi sendiri]
+- 📚 Sedang dipelajari: [bahasa pemrograman laravel]
+- 🛠️ Sedang dibangun: [Vroomly]
+- 🔮 Ingin dicoba berikutnya: [Coming soon]
 
 ## 🧑‍🎓 Pengalaman
 
