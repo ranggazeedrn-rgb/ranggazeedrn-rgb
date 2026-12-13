@@ -30,12 +30,6 @@ Saya senang mengubah ide menjadi pengalaman digital yang berguna. Di sini saya m
 - 🧪 Suka mencoba teknologi dan pendekatan baru, lalu belajar dari prosesnya.
 - 📌 Profil ini menjadi tempat untuk melihat proyek pilihan dan perjalanan coding saya.
 
-## 🎯 Fokus Saat Ini
-
-- 📚 Sedang dipelajari: [bahasa pemrograman laravel]
-- 🛠️ Sedang dibangun: [Vroomly]
-- 🔮 Ingin dicoba berikutnya: [Coming soon]
-
 ## 🧑‍🎓 Pengalaman
 
 2026 — PKL di Universitas Mayasari Bhakti sebagai Web & Mobile Developer.
