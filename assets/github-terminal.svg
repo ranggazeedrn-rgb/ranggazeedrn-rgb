@@ -33,12 +33,12 @@
         </div>
       </div>
 
-<pre><div class="stdin"><span class="ps1-path">ranggazeedrn-rgb@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [##########          ] 46.76%
-<b>PHP         </b> [######              ] 29.19%
-<b>HTML        </b> [###                 ] 12.77%
-<b>KOTLIN      </b> [##                  ] 5.02 %
-<b>CSS         </b> [#                   ] 3.50 %
-<b>BLADE       </b> [#                   ] 2.76 %
+<pre><div class="stdin"><span class="ps1-path">ranggazeedrn-rgb@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [##########          ] 47.81%
+<b>PHP         </b> [######              ] 28.08%
+<b>HTML        </b> [###                 ] 12.29%
+<b>KOTLIN      </b> [#                   ] 4.83 %
+<b>CSS         </b> [#                   ] 4.34 %
+<b>BLADE       </b> [#                   ] 2.65 %
 </div>
 
 </pre>
