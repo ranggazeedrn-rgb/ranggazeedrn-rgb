@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Rangga Ramadiyanto Nurhakim — Digital Builder, Web & Mobile Developer dari Tasikmalaya" width="100%" />
+  <img src="assets/banner.svg" alt="DIGITAL BUILDER — Rangga Ramadiyanto Nurhakim, Web & Mobile Developer dari Tasikmalaya" width="100%" />
 </p>
 
 <p align="center">
@@ -27,6 +27,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/dome.svg" alt="Kubah titik-titik dengan gelombang bercahaya dan konsol whoami" width="100%" />
+</p>
+
+<p align="center">
   <a href="#tentang-saya">Tentang</a> ·
   <a href="#proyek-pilihan">Proyek Pilihan</a> ·
   <a href="#teknologi">Teknologi</a> ·
@@ -48,37 +52,37 @@
 
 ## Proyek Pilihan
 
-### `01` &nbsp;[Promptin.Aja](https://github.com/ranggazeedrn-rgb/Promptin.Aja) &nbsp;[![Live](https://img.shields.io/badge/LIVE-promptinaja.my.id-1446FF?style=flat-square)](https://promptinaja.my.id)
+### `01` `[ AI WORKSPACE ]` &nbsp;[Promptin.Aja](https://github.com/ranggazeedrn-rgb/Promptin.Aja) &nbsp;[![Live](https://img.shields.io/badge/LIVE-promptinaja.my.id-1446FF?style=flat-square)](https://promptinaja.my.id)
 
 Workspace AI berbahasa Indonesia yang mengubah ide mentah menjadi **PRD 10 bagian, blueprint, dan pratinjau UI** — lengkap dengan canvas desain dan integrasi MCP untuk alur kerja *vibe coding*.
 
 `React` `TypeScript` `Express` `Firebase` `Tailwind CSS`
 
-### `02` &nbsp;[Absenku-GOOGLE](https://github.com/ranggazeedrn-rgb/Absenku-GOOGLE) &nbsp;[![Live](https://img.shields.io/badge/LIVE-absenkupkl.my.id-0a7a5a?style=flat-square)](https://absenkupkl.my.id)
+### `02` `[ SISTEM KAMPUS ]` &nbsp;[Absenku-GOOGLE](https://github.com/ranggazeedrn-rgb/Absenku-GOOGLE) &nbsp;[![Live](https://img.shields.io/badge/LIVE-absenkupkl.my.id-0a7a5a?style=flat-square)](https://absenkupkl.my.id)
 
 Sistem **presensi, jurnal, dan monitoring PKL** berbasis QR dinamis & geofence, dengan RBAC per peran dan ekspor PDF/Excel untuk pembimbing dan koordinator.
 
 `React` `TypeScript` `Tailwind CSS` `PostgreSQL` `Drizzle ORM`
 
-### `03` &nbsp;[UMB-Care](https://github.com/ranggazeedrn-rgb/UMB-care) &nbsp;[![Live](https://img.shields.io/badge/LIVE-umb--care.vercel.app-1446FF?style=flat-square)](https://umb-care.vercel.app)
+### `03` `[ HELPDESK ]` &nbsp;[UMB-Care](https://github.com/ranggazeedrn-rgb/UMB-care) &nbsp;[![Live](https://img.shields.io/badge/LIVE-umb--care.vercel.app-1446FF?style=flat-square)](https://umb-care.vercel.app)
 
 **Helpdesk & pelaporan fasilitas kampus**: lapor berbasis ruangan dengan scan QR, cek tiket publik, workspace teknisi, dan dashboard admin *Operational Command Center*.
 
 `Next.js` `TypeScript` `Supabase` `Tailwind CSS`
 
-### `04` &nbsp;[Zentra-Vault](https://github.com/ranggazeedrn-rgb/Zentra-Vault) &nbsp;[![CLI](https://img.shields.io/badge/CLI-zentra--cli-0B0B10?style=flat-square)](https://github.com/ranggazeedrn-rgb/zentra-cli)
+### `04` `[ SECURITY TOOL ]` &nbsp;[Zentra-Vault](https://github.com/ranggazeedrn-rgb/Zentra-Vault) &nbsp;[![CLI](https://img.shields.io/badge/CLI-zentra--cli-0B0B10?style=flat-square)](https://github.com/ranggazeedrn-rgb/zentra-cli)
 
 **Secrets manager** dengan envelope encryption AES-256-GCM, 2FA, dan audit trail — ditemani [zentra-cli](https://github.com/ranggazeedrn-rgb/zentra-cli), CLI pendampingnya yang ditulis dengan Rust.
 
 `Next.js` `TypeScript` `Rust`
 
-### `05` &nbsp;[Portofolio](https://rangga-porto-eta.vercel.app) &nbsp;[![Live](https://img.shields.io/badge/LIVE-rangga--porto--eta.vercel.app-1446FF?style=flat-square)](https://rangga-porto-eta.vercel.app)
+### `05` `[ PORTOFOLIO ]` &nbsp;[Portofolio](https://rangga-porto-eta.vercel.app) &nbsp;[![Live](https://img.shields.io/badge/LIVE-rangga--porto--eta.vercel.app-1446FF?style=flat-square)](https://rangga-porto-eta.vercel.app)
 
 Website portofolio pribadi bergaya **Cobalt Editorial** — hero poster raksasa, model 3D lanyard, kartu proyek, dan kartu Spotify real-time.
 
 `Next.js` `TypeScript` `Tailwind CSS`
 
-### `06` &nbsp;[Gara](https://github.com/ranggazeedrn-rgb/Gara) &nbsp;![Dalam pengembangan](https://img.shields.io/badge/STATUS-dalam%20pengembangan-6B7285?style=flat-square)
+### `06` `[ ANDROID ]` &nbsp;[Gara](https://github.com/ranggazeedrn-rgb/Gara) &nbsp;![Dalam pengembangan](https://img.shields.io/badge/STATUS-dalam%20pengembangan-6B7285?style=flat-square)
 
 Aplikasi Android untuk **perawatan dan pengingat servis motor** — catatan servis, jadwal, dan riwayat dalam satu tempat.
 
@@ -131,7 +135,9 @@ Teknologi yang benar-benar saya pakai di proyek-proyek di atas:
 - **Produk live** — [Promptin.Aja](https://promptinaja.my.id) · [AbsenKu](https://absenkupkl.my.id) · [UMB-Care](https://umb-care.vercel.app)
 
 <p align="center">
-  <code>[ BUILD · SHIP · SECURE · REPEAT ]</code>
-  <br />
+  <img src="assets/footer.svg" alt="From concept to shipped — Rangga, Digital Builder" width="100%" />
+</p>
+
+<p align="center">
   <i>Terus belajar, membangun, dan mengirim ke produksi.</i>
 </p>

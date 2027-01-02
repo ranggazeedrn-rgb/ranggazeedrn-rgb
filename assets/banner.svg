@@ -1,51 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Rangga Ramadiyanto Nurhakim — Digital Builder">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rangga Ramadiyanto Nurhakim — Digital Builder">
   <defs>
-    <radialGradient id="glow" cx="82%" cy="8%" r="65%">
-      <stop offset="0%" stop-color="#1446FF" stop-opacity="0.55"/>
-      <stop offset="45%" stop-color="#1446FF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#1446FF" stop-opacity="0"/>
+    <radialGradient id="blob" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#2E63FF"/>
+      <stop offset="38%" stop-color="#1446FF"/>
+      <stop offset="72%" stop-color="#0A1E7A"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#060608" stop-opacity="1"/>
-      <stop offset="55%" stop-color="#060608" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#060608" stop-opacity="0"/>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#9DB4FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
-      <circle cx="2.5" cy="2.5" r="2.5" fill="#4D7CFF" opacity="0.4"/>
-    </pattern>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F5F6FA"/>
-      <stop offset="70%" stop-color="#F5F6FA"/>
-      <stop offset="100%" stop-color="#9DB4FF"/>
+    <linearGradient id="tileBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4D7CFF"/>
+      <stop offset="100%" stop-color="#0B2BD6"/>
     </linearGradient>
+    <linearGradient id="tileDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A2D36"/>
+      <stop offset="100%" stop-color="#0B0B10"/>
+    </linearGradient>
+    <linearGradient id="tileWhite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C9CDD8"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <filter id="soft2" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
   </defs>
 
-  <rect width="1200" height="400" fill="#060608"/>
-  <rect width="1200" height="400" fill="url(#glow)">
-    <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="620" y="0" width="580" height="400" fill="url(#dots)"/>
-  <rect x="620" y="0" width="580" height="400" fill="url(#fade)"/>
+  <rect width="1200" height="600" fill="#050507"/>
 
-  <text x="905" y="345" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="360" font-weight="800" fill="none" stroke="#1446FF" stroke-width="2" opacity="0.45">R</text>
-  <text x="912" y="345" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="360" font-weight="800" fill="none" stroke="#4D7CFF" stroke-width="1" opacity="0.25">R</text>
+  <!-- electric blue fluid mass, like the reference hero -->
+  <g>
+    <ellipse cx="600" cy="120" rx="560" ry="300" fill="url(#blob)" filter="url(#soft)">
+      <animate attributeName="cx" values="560;650;560" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M120,-40 C420,190 760,-90 1120,120 C900,300 420,330 180,180 C60,105 40,40 120,-40 Z" fill="#1446FF" opacity="0.55" filter="url(#soft)"/>
+    <path d="M300,-60 C560,150 860,-40 1080,60 C900,190 560,210 380,80 C300,22 270,-20 300,-60 Z" fill="url(#sheen)" opacity="0.5" filter="url(#soft2)"/>
+    <path d="M-40,470 C260,380 420,560 760,520 C980,495 1120,560 1240,520 L1240,640 L-40,640 Z" fill="#0A1E7A" opacity="0.5" filter="url(#soft)"/>
+  </g>
 
-  <rect x="0" y="0" width="1200" height="1" fill="#FFFFFF" opacity="0.09"/>
-  <rect x="0" y="399" width="1200" height="1" fill="#FFFFFF" opacity="0.09"/>
-  <rect x="72" y="52" width="44" height="4" fill="#1446FF"/>
+  <!-- top bar -->
+  <text x="48" y="56" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">RN<tspan fill="#4D7CFF">.</tspan></text>
+  <text x="112" y="55" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" letter-spacing="3" fill="#D7DCEA">RANGGA NURHAKIM</text>
+  <text x="600" y="55" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" letter-spacing="3" fill="#AEB6CC">WORK&#160;&#160;·&#160;&#160;PROJECTS&#160;&#160;·&#160;&#160;STACK&#160;&#160;·&#160;&#160;STATS</text>
+  <text x="1152" y="55" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" letter-spacing="3" fill="#AEB6CC">TASIKMALAYA · GMT+7</text>
 
-  <text x="72" y="96" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" letter-spacing="4" fill="#8A93A8">[ TASIKMALAYA · GMT+7 ]&#160;&#160;[ WEB &amp; MOBILE ]</text>
+  <!-- giant headline -->
+  <text x="600" y="228" text-anchor="middle" textLength="1104" lengthAdjust="spacingAndGlyphs" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="138" font-weight="900" letter-spacing="-2" fill="#FFFFFF">DIGITAL BUILDER</text>
 
-  <text x="68" y="196" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="2" fill="url(#name)">RANGGA</text>
-  <text x="72" y="244" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="33" font-weight="600" letter-spacing="9" fill="#C7CCDA">RAMADIYANTO NURHAKIM</text>
+  <!-- bracket label row -->
+  <g font-family="'JetBrains Mono',Consolas,monospace" font-size="15" letter-spacing="3" fill="#C7CCDA">
+    <text x="52" y="272">[ WEB ]</text>
+    <text x="300" y="272">[ MOBILE ]</text>
+    <text x="552" y="272">[ AI WORKSPACE ]</text>
+    <text x="852" y="272">[ SECURITY ]</text>
+    <text x="1072" y="272">[ UI/UX ]</text>
+  </g>
 
-  <rect x="72" y="276" width="252" height="42" rx="21" fill="#1446FF"/>
-  <text x="198" y="304" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" font-weight="700" letter-spacing="4" fill="#FFFFFF">DIGITAL BUILDER</text>
+  <!-- left statement -->
+  <g font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="700" fill="#FFFFFF">
+    <text x="52" y="348">SOFTWARE NYATA,</text>
+    <text x="52" y="388">DATA-DRIVEN, UNTUK</text>
+    <text x="52" y="428">KAMPUS &amp; KREATOR</text>
+  </g>
+  <rect x="52" y="456" width="196" height="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.45"/>
+  <text x="150" y="482" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" letter-spacing="2" fill="#FFFFFF">→ LIHAT PROYEK</text>
 
-  <text x="348" y="304" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" letter-spacing="3" fill="#6B7285">BUILD · SHIP · SECURE · REPEAT</text>
+  <!-- glass stat card -->
+  <g>
+    <rect x="862" y="318" width="290" height="196" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="890" y="412" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="92" font-weight="800" fill="#FFFFFF">&gt;4</text>
+    <text x="890" y="468" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" letter-spacing="2" fill="#C7CCDA">PRODUK LIVE</text>
+    <text x="890" y="492" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" letter-spacing="2" fill="#8A93A8">DI PRODUKSI</text>
+  </g>
 
-  <rect x="72" y="352" width="1056" height="1" fill="#FFFFFF" opacity="0.09"/>
-  <rect x="72" y="351" width="150" height="3" fill="#4D7CFF">
-    <animate attributeName="x" values="72;978;72" dur="9s" repeatCount="indefinite"/>
-  </rect>
+  <!-- floating keycap tiles -->
+  <g transform="translate(560,392) rotate(-12)">
+    <rect x="-52" y="-52" width="104" height="104" rx="22" fill="url(#tileBlue)" stroke="#FFFFFF" stroke-opacity="0.35"/>
+    <rect x="-52" y="-52" width="104" height="40" rx="20" fill="#FFFFFF" opacity="0.18"/>
+    <text x="0" y="16" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="34" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-14;0,0" dur="5s" repeatCount="indefinite" additive="sum"/>
+  </g>
+  <g transform="translate(700,470) rotate(10)">
+    <rect x="-44" y="-44" width="88" height="88" rx="20" fill="url(#tileDark)" stroke="#FFFFFF" stroke-opacity="0.3"/>
+    <text x="0" y="15" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" fill="#FFFFFF">✦</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,14;0,0" dur="6s" repeatCount="indefinite" additive="sum"/>
+  </g>
+  <g transform="translate(428,492) rotate(8)">
+    <rect x="-40" y="-40" width="80" height="80" rx="18" fill="url(#tileWhite)"/>
+    <text x="0" y="14" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#0B0B10">↗</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-12;0,0" dur="7s" repeatCount="indefinite" additive="sum"/>
+  </g>
+
+  <rect x="48" y="552" width="1104" height="1" fill="#FFFFFF" opacity="0.14"/>
+  <text x="48" y="582" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" letter-spacing="3" fill="#8A93A8">RANGGA RAMADIYANTO NURHAKIM</text>
+  <text x="1152" y="582" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" letter-spacing="3" fill="#8A93A8">[ BUILD · SHIP · SECURE ]</text>
 </svg>
