@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="DIGITAL BUILDER — Rangga Ramadiyanto Nurhakim, Web & Mobile Developer dari Tasikmalaya" width="100%" />
+  <img src="assets/banner.svg" alt="DIGITAL BUILDER — Rangga Ramadiyanto Nurhakim, Web & Mobile Developer dari Tasikmalaya" width="94%" />
 </p>
 
 <p align="center">
