@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Rangga Ramadiyanto Nurhakim — Digital Builder">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="8%" r="65%">
+      <stop offset="0%" stop-color="#1446FF" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1446FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1446FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#060608" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#060608" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#060608" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="2.5" fill="#4D7CFF" opacity="0.4"/>
+    </pattern>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5F6FA"/>
+      <stop offset="70%" stop-color="#F5F6FA"/>
+      <stop offset="100%" stop-color="#9DB4FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" fill="#060608"/>
+  <rect width="1200" height="400" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="620" y="0" width="580" height="400" fill="url(#dots)"/>
+  <rect x="620" y="0" width="580" height="400" fill="url(#fade)"/>
+
+  <text x="905" y="345" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="360" font-weight="800" fill="none" stroke="#1446FF" stroke-width="2" opacity="0.45">R</text>
+  <text x="912" y="345" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="360" font-weight="800" fill="none" stroke="#4D7CFF" stroke-width="1" opacity="0.25">R</text>
+
+  <rect x="0" y="0" width="1200" height="1" fill="#FFFFFF" opacity="0.09"/>
+  <rect x="0" y="399" width="1200" height="1" fill="#FFFFFF" opacity="0.09"/>
+  <rect x="72" y="52" width="44" height="4" fill="#1446FF"/>
+
+  <text x="72" y="96" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" letter-spacing="4" fill="#8A93A8">[ TASIKMALAYA · GMT+7 ]&#160;&#160;[ WEB &amp; MOBILE ]</text>
+
+  <text x="68" y="196" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="2" fill="url(#name)">RANGGA</text>
+  <text x="72" y="244" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="33" font-weight="600" letter-spacing="9" fill="#C7CCDA">RAMADIYANTO NURHAKIM</text>
+
+  <rect x="72" y="276" width="252" height="42" rx="21" fill="#1446FF"/>
+  <text x="198" y="304" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" font-weight="700" letter-spacing="4" fill="#FFFFFF">DIGITAL BUILDER</text>
+
+  <text x="348" y="304" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" letter-spacing="3" fill="#6B7285">BUILD · SHIP · SECURE · REPEAT</text>
+
+  <rect x="72" y="352" width="1056" height="1" fill="#FFFFFF" opacity="0.09"/>
+  <rect x="72" y="351" width="150" height="3" fill="#4D7CFF">
+    <animate attributeName="x" values="72;978;72" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
