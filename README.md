@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/dome.svg" alt="Kubah titik-titik dengan gelombang bercahaya dan konsol whoami" width="100%" />
+  <img src="assets/terminal.svg" alt="Terminal whoami — rangga, digital builder dari Tasikmalaya" width="100%" />
 </p>
 
 <p align="center">
